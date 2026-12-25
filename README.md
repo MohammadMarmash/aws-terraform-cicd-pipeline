@@ -1,7 +1,7 @@
 # AWS Terraform CI/CD Pipeline
 
-[![CI - Tests](https://github.com/MuhammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/test.yml/badge.svg)](https://github.com/MuhammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/test.yml)
-[![CD - Deploy](https://github.com/MuhammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/deploy.yml/badge.svg)](https://github.com/MuhammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/deploy.yml)
+[![CI - Tests](https://github.com/MohammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/test.yml/badge.svg)](https://github.com/MohammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/test.yml)
+[![CD - Deploy](https://github.com/MohammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/deploy.yml/badge.svg)](https://github.com/MohammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/deploy.yml)
 [![Terraform](https://img.shields.io/badge/Terraform-1.10%2B-844FBA?logo=terraform&logoColor=white)](https://www.terraform.io/)
 [![AWS](https://img.shields.io/badge/AWS-EC2%20%7C%20VPC%20%7C%20IAM%20%7C%20SSM-FF9900?logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
@@ -68,7 +68,7 @@ Full topology, module layout, and remote-state details are in
 **Run the API locally:**
 
 ```bash
-git clone https://github.com/MuhammadMarmash/aws-terraform-cicd-pipeline.git
+git clone https://github.com/MohammadMarmash/aws-terraform-cicd-pipeline.git
 cd aws-terraform-cicd-pipeline
 docker compose up --build
 # visit http://localhost:5000
