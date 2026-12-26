@@ -1,7 +1,6 @@
 # AWS Terraform CI/CD Pipeline
 
 [![CI - Tests](https://github.com/MohammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/test.yml/badge.svg)](https://github.com/MohammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/test.yml)
-[![CD - Deploy](https://github.com/MohammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/deploy.yml/badge.svg)](https://github.com/MohammadMarmash/aws-terraform-cicd-pipeline/actions/workflows/deploy.yml)
 [![Terraform](https://img.shields.io/badge/Terraform-1.10%2B-844FBA?logo=terraform&logoColor=white)](https://www.terraform.io/)
 [![AWS](https://img.shields.io/badge/AWS-EC2%20%7C%20VPC%20%7C%20IAM%20%7C%20SSM-FF9900?logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
@@ -10,6 +9,8 @@ A Flask REST API deployed to AWS by a fully automated, **keyless** CI/CD pipelin
 Terraform provisions the infrastructure, GitHub Actions tests every pull request, and
 every merge to `main` ships to a running EC2 instance with **no SSH keys and no
 long-lived AWS credentials anywhere in the loop**.
+
+> Deployed on AWS in June 2026, since taken down on purpose to avoid running costs.
 
 ## Architecture
 
